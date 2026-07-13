@@ -1,0 +1,14 @@
+streamlit
+pandas
+plotly
+Pillow
+imagehash
+cloudinary
+reportlab
+qrcode
+requests
+
+# Database layer
+SQLAlchemy>=2.0,<3.0
+psycopg2-binary>=2.9
+python-dotenv>=1.0
